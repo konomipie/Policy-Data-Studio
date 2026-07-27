@@ -1,7 +1,7 @@
 # Investigating Road Deaths in Singapore & Looking Closely at Vision Zero (NYC, Sweden)
 This project first looks at the road safety landscape in Singapore. Then, I look at Vision Zero, a prominent road safety strategy implemented in New York City and Sweden, to see if it could be adopted in Singapore.
 
-The final data story is available here [Link]().
+The final data story is available here [Link](https://jovantay.substack.com/p/getting-below-two).
 
 # Project Overview
 My analysis focuses on 
